@@ -1,0 +1,86 @@
+{
+    "file": "orders.csv",
+    "rows": 200,
+    "columns": 10,
+    "malformed_rows": 2,
+    "column_profiles": [
+        {
+            "name": "order_id",
+            "type": "int",
+            "missing": 0,
+            "unique": 200,
+            "min": 1001,
+            "max": 1200,
+            "mean": 1100.5,
+            "median": 1100.5
+        },
+        {
+            "name": "customer_id",
+            "type": "str",
+            "missing": 0,
+            "unique": 59
+        },
+        {
+            "name": "customer_ref",
+            "type": "str",
+            "missing": 0,
+            "unique": 59
+        },
+        {
+            "name": "city",
+            "type": "str",
+            "missing": 0,
+            "unique": 5
+        },
+        {
+            "name": "category",
+            "type": "str",
+            "missing": 0,
+            "unique": 4
+        },
+        {
+            "name": "quantity",
+            "type": "str",
+            "missing": 2,
+            "unique": 5
+        },
+        {
+            "name": "unit_price",
+            "type": "int",
+            "missing": 3,
+            "unique": 100,
+            "min": 100,
+            "max": 8850,
+            "mean": 2680.71,
+            "median": 2100
+        },
+        {
+            "name": "order_date",
+            "type": "str",
+            "missing": 5,
+            "unique": 101
+        },
+        {
+            "name": "status",
+            "type": "str",
+            "missing": 1,
+            "unique": 1,
+            "constant": true
+        },
+        {
+            "name": "notes",
+            "type": "str",
+            "missing": 156,
+            "unique": 3
+        }
+    ],
+    "constant_columns": [
+        "status"
+    ],
+    "duplicate_columns": [
+        [
+            "customer_id",
+            "customer_ref"
+        ]
+    ]
+}
