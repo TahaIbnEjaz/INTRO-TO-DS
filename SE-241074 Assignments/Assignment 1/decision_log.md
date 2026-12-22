@@ -5,8 +5,7 @@ Columns:
 # Data Cleaning Decision Log
 
 | Problem | Evidence | Decision | Reason and rejected alternative |
-
-
+|--|--|--|---|
 | Invalid quantity | '2o' found once | Convert to missing and flag | Cannot confirm intended value; rejected assuming it means 20. |
 | Missing quantity | 2 N/A values | Keep missing and flag | No reliable replacement; rejected filling with median. |
 | Missing unit price | 3 missing values | Keep missing and flag | Price cannot be established; rejected filling with average. |
